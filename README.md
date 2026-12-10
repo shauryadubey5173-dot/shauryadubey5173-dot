@@ -36,9 +36,13 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shauryadubey5173-dot&show_icons=true&theme=tokyonight&hide_border=true" />
+<a href="https://github-readme-stats.vercel.app/api?username=shauryadubey5173-dot">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shauryadubey5173-dot&show_icons=true&theme=tokyonight&hide_border=true" />
+</a>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shauryadubey5173-dot&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://github-readme-stats.vercel.app/api/top-langs/?username=shauryadubey5173-dot">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shauryadubey5173-dot&layout=compact&theme=tokyonight&hide_border=true" />
+</a>
 
 </div>
 
